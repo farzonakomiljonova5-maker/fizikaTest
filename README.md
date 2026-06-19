@@ -1,0 +1,2 @@
+# fizikaTest
+Fizika yakuniy testlari
